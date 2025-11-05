@@ -102,7 +102,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -129,8 +128,9 @@ dmypy.json
 .pyre/
 
 # editors
-.vscode/
 .idea
 *.iml
 
 .DS_Store
+config.bat
+node_modules
